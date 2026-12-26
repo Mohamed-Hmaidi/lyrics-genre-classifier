@@ -5,7 +5,7 @@ An end-to-end natural language processing (NLP) project that predicts whether En
 ## Video Walkthrough
 
 A detailed explanation of the project
-https://drive.google.com/file/d/1sYSTZ_jStFUuayh0AmkDF4pY7GmHyB-f/view?usp=drive_link
+[▶ Watch the Project Walkthrough](https://drive.google.com/file/d/1sYSTZ_jStFUuayh0AmkDF4pY7GmHyB-f/view?usp=drive_link)
 
 ## Technologies Used
 
