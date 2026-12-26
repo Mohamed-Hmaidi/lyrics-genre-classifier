@@ -2,6 +2,23 @@
 
 An end-to-end natural language processing (NLP) project that predicts whether English song lyrics belong to Pop, Rock, or Hip-Hop. It compares a logistic regression baseline with a TensorFlow/Keras neural network using TF-IDF features.
 
+## Video Walkthrough
+
+A detailed explanation of the project
+https://drive.google.com/file/d/1sYSTZ_jStFUuayh0AmkDF4pY7GmHyB-f/view?usp=drive_link
+
+## Technologies Used
+
+- Python
+- Jupyter Notebook
+- TensorFlow / Keras
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+- Hugging Face
+
+
 ## Dataset
 
 The notebook downloads [Veucci/lyric-to-3genre](https://huggingface.co/datasets/Veucci/lyric-to-3genre) from Hugging Face. Of 3,014 records, 2,872 remain after filtering and deduplication. Genre IDs are inferred from the reported class counts rather than explicit label metadata.
